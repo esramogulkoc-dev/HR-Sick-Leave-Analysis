@@ -1,3 +1,14 @@
+<img width="1835" height="782" alt="image" src="https://github.com/user-attachments/assets/7c8f7afb-2922-4fe3-8b31-5df6be1841ca" />
+
+
+
+
+
+
+
+
+
+
 # 🏭 HR Sick Leave Analysis (Team Project)
 
 This project was developed as a **team assignment** within a **2-week timeline**. We analyzed a dataset of **1.5 million rows** to track sickness-related absenteeism and evaluate operational capacity for ArcelorMittal.
